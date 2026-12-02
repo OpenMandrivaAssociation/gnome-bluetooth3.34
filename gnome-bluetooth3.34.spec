@@ -13,11 +13,11 @@
 Name: 	 	gnome-bluetooth3.34
 Summary: 	GNOME Bluetooth Subsystem
 Version:	3.34.5
-Release:	11
+Release:	12
 Source0:	http://download.gnome.org/sources/gnome-bluetooth/%{url_ver}/gnome-bluetooth-%{version}.tar.xz
 Source1:	61-gnome-bluetooth-rfkill.rules
 Patch0:		755fd758f866d3a3f7ca482942beee749f13a91e.patch
-URL:		https://usefulinc.com/software/gnome-bluetooth/
+URL:		https://wiki.gnome.org/Projects/GnomeBluetooth
 #gw lib is LGPL, main app is GPL
 License:	GPLv2+ and LGPLv2+
 Group:		Graphical desktop/GNOME
